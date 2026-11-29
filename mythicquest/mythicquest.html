@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090a0f" />
+  <title>MythicQuest · Xbox Game Tracker · XZDDev</title>
+  <meta name="description" content="Discover Xbox games, build your collection, follow upcoming releases, and celebrate every completion with MythicQuest." />
+  <meta property="og:title" content="MythicQuest · XZDDev" />
+  <meta property="og:description" content="Your Xbox games, collection, achievements, and upcoming releases in one place." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xzddev.github.io/mythicquest/mythicquest.html" />
+  <meta property="og:image" content="https://xzddev.github.io/mythicquest/mythicquest.png" />
+  <link rel="icon" type="image/png" href="mythicquest.png" />
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="../assets/navigation.css" />
+  <style>
+    :root { --accent: #35d267; --accent-soft: rgba(53, 210, 103, 0.18); }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; overflow-x: hidden; isolation: isolate; }
+    a { color: var(--text); }
+    .container { width: min(1100px, calc(100% - 2rem)); min-height: 100vh; margin: 0 auto; position: relative; z-index: 1; display: flex; flex-direction: column; }
+    .topbar { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: 1rem 0; }
+    .brand-link { display: inline-flex; align-items: center; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,.28); }
+    .brand-logo { width: 100%; height: 100%; display: block; object-fit: cover; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: .9rem; align-items: center; justify-content: center; grid-column: 2; }
+    .nav-links a,.footer-links a { color: var(--muted); text-decoration: none; font-weight: 600; opacity: .9; }
+    .hero { padding: 2rem 0 1rem; }
+    .hero-card,.section-card { position: relative; overflow: hidden; padding: 1.75rem; border: 1px solid color-mix(in srgb, var(--accent) 38%, transparent); border-radius: 8px; background: linear-gradient(135deg, var(--accent-soft), rgba(255,255,255,.03) 44%, rgba(20,110,63,.12)), var(--surface); box-shadow: 0 20px 58px rgba(0,0,0,.34), 0 0 34px rgba(53,210,103,.12); }
+    .hero-card { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 1.5rem; align-items: center; }
+    .hero-card::after,.section-card::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg,transparent 8%,rgba(255,255,255,.12),transparent 42%); opacity: .42; }
+    .hero-card > *,.section-card > * { position: relative; z-index: 1; }
+    .app-icon { width: 120px; height: 120px; border-radius: 8px; display: block; object-fit: cover; box-shadow: 0 10px 24px rgba(0,0,0,.16); }
+    h1 { margin: 0 0 .5rem; font-size: clamp(2.4rem,7vw,5.2rem); font-weight: 800; line-height: .98; letter-spacing: -.045em; }
+    h2 { margin: 0 0 .75rem; font-size: clamp(1.6rem,3vw,2.2rem); }
+    h3 { margin: 0 0 .45rem; }
+    .eyebrow { display: inline-flex; margin-bottom: .55rem; padding: .24rem .58rem; border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); border-radius: 999px; background: var(--accent-soft); color: #baf4cb; font-size: .74rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+    .intro { margin: 0 0 1rem; max-width: 760px; color: var(--muted); font-size: 1.08rem; }
+    .platform-badges { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+    .platform-badge { display: inline-flex; width: fit-content; padding: .22rem .56rem; border: 1px solid var(--border); border-radius: 999px; background: rgba(255,255,255,.07); color: var(--text); font-size: .74rem; font-weight: 700; line-height: 1.2; }
+    section { padding: 1.5rem 0; }
+    .section-card { padding: 1.75rem; }
+    .section-copy { max-width: 760px; margin: 0; color: var(--muted); }
+    .feature-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .feature { padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(255,255,255,.035); }
+    .feature h3 { font-size: 1.1rem; }
+    .feature p { margin: 0; color: var(--muted); }
+    .screenshots { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 1rem; margin-top: 1rem; }
+    .screenshots img { width: 100%; aspect-ratio: 9 / 19; object-fit: cover; border: 1px solid var(--border); border-radius: 8px; background: rgba(0,0,0,.22); box-shadow: 0 14px 34px rgba(0,0,0,.26); transition: transform .2s ease; }
+    .screenshots img:hover { transform: translateY(-3px); }
+    .post-link { display: inline-flex; margin-top: 1rem; padding: .65rem 1rem; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); border-radius: 8px; background: var(--accent-soft); color: var(--text); text-decoration: none; font-weight: 700; }
+    footer { padding: 1.5rem 0 2.5rem; margin-top: auto; color: var(--muted); text-align: center; }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; margin-top: .75rem; }
+    @media (max-width: 760px) { .hero-card { grid-template-columns: 1fr; text-align: center; } .app-icon { margin: 0 auto; } .intro { margin-left: auto; margin-right: auto; } .platform-badges { justify-content: center; } .screenshots { grid-template-columns: repeat(2,minmax(0,1fr)); } .feature-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { body::before,body::after { animation: none; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand-link" href="../XZDDev/index.html" aria-label="XZDDev home"><img src="https://github.com/XZDDev.png" class="brand-logo" alt="XZDDev logo" /></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="primaryNavigation" aria-label="Primary" aria-hidden="true">
+        <a href="../XZDDev/index.html">Home</a><a href="../blog/index.html">Blog</a><a href="mythicquest.html" aria-current="page">MythicQuest</a><a href="../releasequest/releasequest.html">ReleaseQuest</a><a href="../olilo/olilo-status.html">Olilo Status</a>
+      </nav>
+    </div>
+    <header class="hero"><div class="hero-card hero-layout">
+      <img src="mythicquest.png" class="app-icon" alt="MythicQuest app icon" />
+      <div><span class="eyebrow">Xbox game tracker</span><h1>MythicQuest</h1><p class="intro">Your next game, all in one place. Build a wishlist, keep your Xbox collection in view, and make every completion feel like an achievement.</p><div class="platform-badges"><span class="platform-badge">iPhone</span></div></div>
+    </div></header>
+    <main>
+      <section><div class="section-card"><span class="eyebrow">Discover · Organise · Play</span><h2>Your Xbox games, in one place</h2><p class="section-copy">MythicQuest helps you discover games for Xbox Series X|S and Xbox One, organise what you own and want to play, and plan around what is coming next.</p>
+        <div class="feature-grid">
+          <article class="feature"><h3>Build your collection</h3><p>Keep Wishlist, Playing, Ongoing, Backlog, Completed, Dropped, and Archived games together in My Lists.</p></article>
+          <article class="feature"><h3>Celebrate completions</h3><p>Mark a game Completed and earn the Mythic Achievement badge, with a vivid green highlight around your finished game.</p></article>
+          <article class="feature"><h3>Know before you play</h3><p>Explore game details, critic scores, completion times, and a shortcut to the game’s TrueAchievements guide.</p></article>
+          <article class="feature"><h3>Plan your next quest</h3><p>See upcoming Xbox releases in a personal calendar and keep launch dates in view.</p></article>
+          <article class="feature"><h3>Make it yours</h3><p>Choose the tab MythicQuest opens to and tailor the app to the way you keep your collection.</p></article>
+          <article class="feature"><h3>Browse with focus</h3><p>Find games and move between lists with a dark interface and clear green accents.</p></article>
+        </div>
+      </div></section>
+      <section aria-labelledby="screenshotsTitle"><div class="section-card"><span class="eyebrow">A closer look</span><h2 id="screenshotsTitle">MythicQuest on iPhone</h2><p class="section-copy">Browse your lists, game details, release calendar, and personal settings.</p><div class="screenshots">
+        <img src="screenshots/01-my-lists.png" alt="My Lists with upcoming Xbox games in MythicQuest" loading="lazy" />
+        <img src="screenshots/02-completed.png" alt="Completed game with Mythic Achievement Earned badge" loading="lazy" />
+        <img src="screenshots/03-game-details.png" alt="Xbox game details and TrueAchievements guide" loading="lazy" />
+        <img src="screenshots/04-calendar.png" alt="Upcoming Xbox releases in the MythicQuest calendar" loading="lazy" />
+        <img src="screenshots/05-settings.png" alt="MythicQuest settings and starting tab choices" loading="lazy" />
+      </div></div></section>
+      <section><div class="section-card"><span class="eyebrow">From the blog</span><h2>Follow the quest</h2><p class="section-copy">Read about building an Xbox collection, celebrating every completion, and getting ready for your next release.</p><a class="post-link" href="../blog/index.html#mythicquest-introduction">Read MythicQuest posts</a></div></section>
+    </main>
+    <footer><div>© 2026 Aaron Doe (XZDDev)</div><div class="footer-links"><a href="../XZDDev/index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../releasequest/releasequest.html">ReleaseQuest</a><a href="../compliance/privacy.html">Privacy</a><a href="../compliance/support.html">Support</a></div></footer>
+  </div>
+  <script src="../assets/navigation.js"></script>
+</body>
+</html>

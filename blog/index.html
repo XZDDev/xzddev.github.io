@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="../XZDDev/favicon.svg" />
   <title>XZDDev Blog</title>
-  <meta name="description" content="Launch notes for XZDDev apps including ReleaseQuest, Olilo Status, and Paizo." />
+  <meta name="description" content="Launch notes and product updates for MythicQuest, ReleaseQuest, Olilo Status, and Paizo from XZDDev." />
   <meta property="og:title" content="XZDDev Blog" />
   <meta property="og:description" content="Launch notes, app updates, and product news from XZDDev." />
   <meta property="og:type" content="website" />
@@ -243,6 +243,14 @@
       box-shadow: 0 20px 58px rgba(0, 0, 0, 0.34), 0 0 34px rgba(180, 124, 255, 0.18);
     }
 
+    .content-highlight--mythicquest {
+      border-color: color-mix(in srgb, #35d267 48%, transparent);
+      background:
+        linear-gradient(135deg, rgba(53, 210, 103, 0.19), rgba(255, 255, 255, 0.03) 44%, rgba(20, 110, 63, 0.2)),
+        var(--surface);
+      box-shadow: 0 20px 58px rgba(0, 0, 0, 0.34), 0 0 34px rgba(53, 210, 103, 0.14);
+    }
+
     .post-header {
       display: grid;
       grid-template-columns: 72px 1fr;
@@ -418,6 +426,7 @@
       <nav class="nav-links" id="primaryNavigation" aria-label="Primary" aria-hidden="true">
         <a href="../XZDDev/index.html">Home</a>
         <a href="index.html" aria-current="page">Blog</a>
+        <a href="../mythicquest/mythicquest.html">MythicQuest</a>
         <a href="../releasequest/releasequest.html">ReleaseQuest</a>
         <a href="../olilo/olilo-status.html">Olilo Status</a>
       </nav>
@@ -436,6 +445,27 @@
     </header>
 
     <main class="post-list" aria-label="Blog posts">
+      <article class="post-card content-highlight content-highlight--mythicquest" id="mythicquest-introduction">
+        <div class="post-header"><img src="../mythicquest/mythicquest.png" alt="MythicQuest Icon" class="app-icon" /><div><p class="post-meta">MythicQuest · Xbox game tracker</p><h2>Meet MythicQuest: your Xbox collection, all in one place</h2><div class="post-tags"><span class="post-tag">MythicQuest</span><span class="post-tag">Xbox</span><span class="post-tag">Game tracking</span></div></div></div>
+        <img src="../mythicquest/screenshots/01-my-lists.png" alt="MythicQuest My Lists view on iPhone" class="launch-image" loading="lazy" />
+        <p class="post-copy">MythicQuest brings Xbox Series X|S and Xbox One games into one personal collection. Build a wishlist, keep track of what you are playing, and organise your backlog and completed games. Game details, scores, completion times, and release dates help you decide what to play next.</p>
+        <div class="post-actions"><a class="post-link" href="../mythicquest/mythicquest.html">View MythicQuest</a></div>
+      </article>
+
+      <article class="post-card content-highlight content-highlight--mythicquest" id="mythicquest-completions">
+        <div class="post-header"><img src="../mythicquest/mythicquest.png" alt="MythicQuest Icon" class="app-icon" /><div><p class="post-meta">MythicQuest · Collection feature</p><h2>Every completion deserves a trophy</h2><div class="post-tags"><span class="post-tag">Completed</span><span class="post-tag">Achievements</span><span class="post-tag">MythicQuest</span></div></div></div>
+        <img src="../mythicquest/screenshots/02-completed.png" alt="A completed game with its Mythic Achievement Earned badge" class="launch-image" loading="lazy" />
+        <p class="post-copy">When you mark a game Completed in MythicQuest, it earns a Mythic Achievement badge. A green animated frame makes completed games stand out in your collection, giving every finished adventure its moment.</p>
+        <div class="post-actions"><a class="post-link" href="../mythicquest/mythicquest.html">See MythicQuest</a></div>
+      </article>
+
+      <article class="post-card content-highlight content-highlight--mythicquest" id="mythicquest-game-details">
+        <div class="post-header"><img src="../mythicquest/mythicquest.png" alt="MythicQuest Icon" class="app-icon" /><div><p class="post-meta">MythicQuest · Game details</p><h2>Know before you play</h2><div class="post-tags"><span class="post-tag">Game guides</span><span class="post-tag">Xbox</span><span class="post-tag">MythicQuest</span></div></div></div>
+        <img src="../mythicquest/screenshots/03-game-details.png" alt="MythicQuest game detail page with an achievement guide link" class="launch-image" loading="lazy" />
+        <p class="post-copy">MythicQuest game pages bring useful details together, including platform information, release dates, critic scores, and completion times. For achievement hunters, a direct link opens the game’s guide on TrueAchievements.</p>
+        <div class="post-actions"><a class="post-link" href="../mythicquest/mythicquest.html">Explore MythicQuest</a></div>
+      </article>
+
       <article class="post-card content-highlight" id="releasequest-liquid-glass-redesign">
         <div class="post-header">
           <img src="../releasequest/releasequest.png" alt="ReleaseQuest Icon" class="app-icon" />
