@@ -330,12 +330,10 @@
 
     .screenshots-grid {
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1rem;
       margin-top: 1rem;
     }
-
-    .screenshots-platform + .screenshots-platform { margin-top: 1.75rem; }
 
     .screenshots-platform h3 {
       margin: 0;
@@ -344,8 +342,8 @@
 
     .screenshot {
       width: 100%;
-      aspect-ratio: 9 / 19;
-      object-fit: cover;
+      aspect-ratio: 1206 / 2622;
+      object-fit: contain;
       border: 1px solid var(--border);
       border-radius: 8px;
       background: rgba(0, 0, 0, 0.22);
@@ -491,19 +489,6 @@
                 alt="Download on the App Store"
               />
             </a>
-
-            <a
-              class="store-badge google-play-badge"
-              href="https://play.google.com/store/apps/details?id=co.releasequest.xzddev"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Get ReleaseQuest on Google Play"
-            >
-              <img
-                src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-                alt="Get it on Google Play"
-              />
-            </a>
           </div>
         </div>
       </div>
@@ -579,30 +564,21 @@
         <h2 id="screenshotsTitle">Screenshots</h2>
 
         <p class="section-copy">
-          Explore upcoming and recent releases, detailed game information, your game lists, calendar, and search on iOS and Android.
+          Explore upcoming and recent releases, detailed game information, your game lists, calendar, and search on iOS.
         </p>
 
         <div class="screenshots-platform">
           <h3>iOS</h3>
           <div class="screenshots-grid">
-            <img src="i1.png" alt="ReleaseQuest on iOS screenshot 1" class="screenshot" />
-            <img src="i2.png" alt="ReleaseQuest on iOS screenshot 2" class="screenshot" />
-            <img src="i3.png" alt="ReleaseQuest on iOS screenshot 3" class="screenshot" />
-            <img src="i4.png" alt="ReleaseQuest on iOS screenshot 4" class="screenshot" />
-            <img src="i5.png" alt="ReleaseQuest on iOS screenshot 5" class="screenshot" />
+            <img src="ios-screenshot-1.png" alt="ReleaseQuest My Lists on iPhone" class="screenshot" loading="lazy" />
+            <img src="ios-screenshot-2.png" alt="ReleaseQuest game details on iPhone" class="screenshot" loading="lazy" />
+            <img src="ios-screenshot-3.png" alt="ReleaseQuest statistics on iPhone" class="screenshot" loading="lazy" />
+            <img src="ios-screenshot-4.png" alt="ReleaseQuest goals and challenges on iPhone" class="screenshot" loading="lazy" />
+            <img src="ios-screenshot-5.png" alt="ReleaseQuest player profile on iPhone" class="screenshot" loading="lazy" />
+            <img src="ios-screenshot-6.png" alt="ReleaseQuest calendar on iPhone" class="screenshot" loading="lazy" />
           </div>
         </div>
 
-        <div class="screenshots-platform">
-          <h3>Android</h3>
-          <div class="screenshots-grid">
-            <img src="a1.png" alt="ReleaseQuest on Android screenshot 1" class="screenshot" />
-            <img src="a2.png" alt="ReleaseQuest on Android screenshot 2" class="screenshot" />
-            <img src="a3.png" alt="ReleaseQuest on Android screenshot 3" class="screenshot" />
-            <img src="a4.png" alt="ReleaseQuest on Android screenshot 4" class="screenshot" />
-            <img src="a5.png" alt="ReleaseQuest on Android screenshot 5" class="screenshot" />
-          </div>
-        </div>
       </div>
     </section>
 

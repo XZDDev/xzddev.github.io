@@ -311,26 +311,6 @@
       max-width: 760px;
     }
 
-    .screenshots-grid {
-      display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-
-    .screenshot {
-      width: 100%;
-      aspect-ratio: 9 / 19;
-      object-fit: cover;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: rgba(0, 0, 0, 0.22);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.26);
-      transition: transform 0.2s ease;
-    }
-
-    .screenshot:hover { transform: translateY(-3px); }
-
     footer {
       padding: 1.5rem 0 2.5rem;
       margin-top: auto;
@@ -387,10 +367,6 @@
       .hero-card {
         grid-template-columns: 1fr;
         text-align: center;
-      }
-
-      .screenshots-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .app-icon { margin: 0 auto; }
@@ -507,25 +483,6 @@
         <p class="section-copy" style="margin-top: 1rem;">
           Whether you're checking a reported issue or looking for the latest network updates, Olilo Status helps you stay informed wherever you are.
         </p>
-      </div>
-    </section>
-
-    <section aria-labelledby="screenshotsTitle">
-      <div class="section-card">
-        <h2 id="screenshotsTitle">Screenshots</h2>
-
-        <p class="section-copy">
-          Check Olilo network status from iOS and Android, with incidents, service availability, and maintenance details close at hand.
-        </p>
-
-        <div class="screenshots-grid">
-          <img src="olilo-ios-1.png" alt="Olilo Status iOS overview screenshot" class="screenshot" />
-          <img src="olilo-ios-2.png" alt="Olilo Status iOS incidents screenshot" class="screenshot" />
-          <img src="olilo-ios-3.png" alt="Olilo Status iOS details screenshot" class="screenshot" />
-          <img src="olilo-android-1.png" alt="Olilo Status Android overview screenshot" class="screenshot" />
-          <img src="olilo-android-2.png" alt="Olilo Status Android incidents screenshot" class="screenshot" />
-          <img src="olilo-android-3.png" alt="Olilo Status Android details screenshot" class="screenshot" />
-        </div>
       </div>
     </section>
 
