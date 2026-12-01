@@ -34,6 +34,17 @@ button, input, select, textarea { font: inherit; }
 .app-card, .update-card, .post-card, .feature { transition: transform .2s ease, border-color .2s ease, background .2s ease; }
 footer { color: var(--muted); }
 
+.social-float { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 100; display: grid; justify-items: end; gap: .65rem; }
+.social-float__toggle { display: inline-flex; align-items: center; gap: .55rem; padding: .72rem 1rem; border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border)); border-radius: 999px; color: var(--text); background: rgba(12,19,28,.96); box-shadow: 0 10px 30px rgba(0,0,0,.38), 0 0 22px color-mix(in srgb, var(--accent) 14%, transparent); font-size: .82rem; font-weight: 750; cursor: pointer; backdrop-filter: blur(14px); }
+.social-float__toggle::before { content: "↗"; display: grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; color: var(--bg); background: var(--accent); font-size: .9rem; }
+.social-float__panel { width: min(18rem, calc(100vw - 2rem)); padding: 1rem; border: 1px solid color-mix(in srgb, var(--accent) 42%, var(--border)); border-radius: 14px 5px 14px 5px; background: rgba(12,19,28,.97); box-shadow: 0 18px 48px rgba(0,0,0,.42); backdrop-filter: blur(16px); }
+.social-float__panel[hidden] { display: none; }
+.social-float__title { margin: 0 0 .65rem; color: var(--text); font-size: .9rem; font-weight: 800; }
+.social-float__links { display: grid; gap: .4rem; }
+.social-float__links a { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .65rem .72rem; border: 1px solid var(--border); border-radius: 8px; color: var(--text); background: rgba(255,255,255,.035); text-decoration: none; font-size: .8rem; font-weight: 650; transition: border-color .18s, background .18s, transform .18s; }
+.social-float__links a::after { content: "↗"; color: var(--accent); }
+.social-float__links a:hover { transform: translateY(-1px); border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+
 @media (max-width: 760px) {
   .container { width: min(100% - 1.25rem, 620px); }
   .topbar { min-height: 68px; grid-template-columns: auto 1fr auto; gap: .5rem; }
