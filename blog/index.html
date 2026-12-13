@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="../XZDDev/favicon.svg" />
   <title>XZDDev Blog</title>
-  <meta name="description" content="Launch notes and product updates for MythicQuest and ReleaseQuest from XZDDev." />
+  <meta name="description" content="Launch notes and product updates for MythicQuest, ReleaseQuest, Watermark Guard and other XZDDev apps." />
   <meta property="og:title" content="XZDDev Blog" />
   <meta property="og:description" content="Launch notes, app updates, and product news from XZDDev." />
   <meta property="og:type" content="website" />
@@ -430,6 +430,7 @@
         <a href="index.html" aria-current="page">Blog</a>
         <a href="../mythicquest/mythicquest.html">MythicQuest</a>
         <a href="../releasequest/releasequest.html">ReleaseQuest</a>
+        <a href="../watermarkguard/watermarkguard.html">Watermark Guard</a>
         <a href="../olilo/olilo-status.html">Olilo Status</a>
       </nav>
     </div>
@@ -447,6 +448,14 @@
     </header>
 
     <main class="post-list" aria-label="Blog posts">
+      <article class="post-card content-highlight" id="watermark-guard-launch">
+        <div class="post-header"><img src="../watermarkguard/watermarkguard.png" alt="Watermark Guard app icon" class="app-icon" /><div><p class="post-meta">13 December 2026 · Windows launch</p><h2>Introducing Watermark Guard for Windows</h2><div class="post-tags"><span class="post-tag">Watermark Guard</span><span class="post-tag">Windows</span><span class="post-tag">Launch</span></div></div></div>
+        <img src="../watermarkguard/watermarkguard-screenshot.png" alt="Watermark Guard running on Windows, showing Explorer watermark status" class="launch-image" loading="lazy" />
+        <p class="post-copy">Watermark Guard is a new Windows utility for keeping the Windows Insider build watermark hidden while Explorer runs. It resolves and validates the matching routine, applies the change to Explorer’s live process, and can reapply it when Explorer restarts. It supports Windows 10 version 2004 and later on x64 and ARM64.</p>
+        <p class="post-copy">The app is free and open source. It relies on undocumented Windows internals, so a Windows update can temporarily affect compatibility. It does not modify system files or remove the separate “Activate Windows” watermark.</p>
+        <div class="post-actions"><a class="post-link" href="../watermarkguard/watermarkguard.html">Explore Watermark Guard</a><a class="post-link" href="https://github.com/XZDDev/WatermarkGuard/releases/latest" target="_blank" rel="noopener noreferrer">Download for Windows</a></div>
+      </article>
+
       <article class="post-card content-highlight content-highlight--mythicquest" id="mythicquest-introduction">
         <div class="post-header"><img src="../mythicquest/mythicquest.png" alt="MythicQuest Icon" class="app-icon" /><div><p class="post-meta">MythicQuest · Xbox game tracker</p><h2>Meet MythicQuest: your Xbox collection, all in one place</h2><div class="post-tags"><span class="post-tag">MythicQuest</span><span class="post-tag">Xbox</span><span class="post-tag">Game tracking</span></div></div></div>
         <img src="../mythicquest/screenshots/blog-introduction.png" alt="MythicQuest My Lists view on iPhone" class="launch-image" loading="lazy" />
@@ -569,6 +578,7 @@
         <a href="../XZDDev/index.html">Home</a>
         <a href="index.html">Blog</a>
         <a href="../releasequest/releasequest.html">ReleaseQuest</a>
+        <a href="../watermarkguard/watermarkguard.html">Watermark Guard</a>
         <a href="../olilo/olilo-status.html">Olilo Status</a>
         <a href="../compliance/privacy.html">Privacy Policy</a>
         <a href="../compliance/support.html">Support</a>

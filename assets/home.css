@@ -118,7 +118,8 @@ h1 { max-width: 18ch; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.04; le
 .app-card--mythicquest { grid-column: span 7; min-height: 310px; padding: 1.8rem; }
 .app-card--releasequest { grid-column: span 5; transform: translateY(2rem); }
 .app-card--releasequest:hover { transform: translateY(calc(2rem - 3px)); }
-.app-card--olilo { grid-column: 3 / span 6; min-height: 230px; }
+.app-card--watermarkguard { grid-column: 1 / span 6; min-height: 230px; }
+.app-card--olilo { grid-column: 7 / span 6; min-height: 230px; }
 .app-card--highlight { background: linear-gradient(135deg, var(--accent-soft), rgba(255,255,255,.025) 56%, rgba(255,255,255,.01)), var(--surface); }
 .app-icon { width: 78px; height: 78px; border-radius: 19px; }
 .app-card--mythicquest .app-icon { width: 92px; height: 92px; }
@@ -136,7 +137,8 @@ h1 { max-width: 18ch; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.04; le
   h1 { font-size: 2.2rem; }
   .app-card--mythicquest { grid-column: span 7; }
   .app-card--releasequest { grid-column: span 5; }
-  .app-card--olilo { grid-column: 4 / span 6; }
+  .app-card--watermarkguard { grid-column: 1 / span 6; }
+  .app-card--olilo { grid-column: 7 / span 6; }
 }
 @media (max-width: 760px) {
   .hero { padding: 2rem 0 2.5rem; }
@@ -152,7 +154,7 @@ h1 { max-width: 18ch; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.04; le
   .update-card:nth-child(2) { transform: none; }
   .update-card:nth-child(2):hover { transform: translateY(-3px); }
   .app-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: .7rem; }
-  .app-card, .app-card--mythicquest, .app-card--releasequest, .app-card--olilo { grid-column: 1 / -1; min-height: 0; grid-template-columns: 58px minmax(0, 1fr); gap: .85rem; padding: 1rem; transform: none; border-radius: 5px 15px 5px 15px; }
+  .app-card, .app-card--mythicquest, .app-card--releasequest, .app-card--watermarkguard, .app-card--olilo { grid-column: 1 / -1; min-height: 0; grid-template-columns: 58px minmax(0, 1fr); gap: .85rem; padding: 1rem; transform: none; border-radius: 5px 15px 5px 15px; }
   .app-card--releasequest:hover { transform: translateY(-3px); }
   .app-icon, .app-card--mythicquest .app-icon { width: 58px; height: 58px; border-radius: 14px; }
   .app-card h2 { font-size: 1.2rem; }

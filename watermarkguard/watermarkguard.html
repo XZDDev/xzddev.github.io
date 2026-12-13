@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watermark Guard · XZDDev</title>
+  <meta name="description" content="Watermark Guard keeps the Windows Insider build watermark hidden in Explorer and reapplies the change when Explorer restarts. Free Windows utility for x64 and ARM64." />
+  <meta property="og:title" content="Watermark Guard · XZDDev" />
+  <meta property="og:description" content="Keep the Windows Insider build watermark hidden in Explorer. Available for Windows 10 and later on x64 and ARM64." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xzddev.github.io/watermarkguard/watermarkguard.html" />
+  <meta property="og:image" content="https://xzddev.github.io/watermarkguard/watermarkguard.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="watermarkguard.png" />
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="../assets/site.css" />
+  <link rel="stylesheet" href="../assets/intro.css" />
+  <link rel="stylesheet" href="../assets/navigation.css" />
+  <style>
+    .container { width: min(1100px, calc(100% - 2rem)); margin: 0 auto; min-height: 100vh; display:flex; flex-direction:column; position:relative; z-index:1; }
+    body { margin:0; min-height:100vh; background:#090a0f; color:#f7f8fb; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.6; }
+    .topbar { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:1rem; padding:1rem 0; }
+    .brand-link { display:inline-flex; width:52px; height:52px; border-radius:50%; overflow:hidden; }
+    .brand-logo { width:100%; height:100%; object-fit:cover; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:.9rem; align-items:center; justify-content:center; grid-column:2; }
+    .nav-links a,.footer-links a { color:#a6adbb; text-decoration:none; font-weight:600; }
+    .hero { padding:2rem 0 1rem; }
+    .hero-card,.section-card { padding:2rem; border:1px solid rgba(118,182,255,.38); border-radius:8px; background:linear-gradient(135deg,rgba(118,182,255,.18),rgba(255,255,255,.03) 44%,rgba(101,232,255,.12)),#141720; box-shadow:0 20px 58px rgba(0,0,0,.34); }
+    .hero-card { display:grid; grid-template-columns:120px minmax(0,1fr); gap:1.5rem; align-items:center; }
+    .app-icon { width:120px;height:120px;border-radius:8px;object-fit:cover; }
+    h1 { margin:0 0 .5rem;font-size:clamp(2.4rem,7vw,5.2rem);line-height:.98;letter-spacing:-.045em; }
+    h2 { margin:0 0 .75rem;font-size:clamp(1.6rem,3vw,2.2rem); }
+    .intro,.section-copy { color:#a6adbb; max-width:760px; }
+    .platform-badges,.cta-row { display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-top:1rem; }
+    .platform-badge { padding:.22rem .56rem;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.07);font-size:.78rem;font-weight:700; }
+    .app-badge { display:inline-block;margin-bottom:.55rem;padding:.24rem .58rem;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.08);font-size:.74rem;font-weight:800;text-transform:uppercase; }
+    .button { display:inline-flex;padding:.8rem 1.1rem;border-radius:6px;background:#f7f8fb;color:#090a0f;text-decoration:none;font-weight:800; }
+    section { padding:1rem 0; } .section-card { padding:1.75rem; }
+    .screenshot { display:block;width:100%;height:auto;margin-top:1.25rem;border:1px solid rgba(255,255,255,.12);border-radius:8px; }
+    .features-list { padding-left:1.2rem;color:#f7f8fb; } .features-list li { margin:.55rem 0; }
+    footer { padding:1.5rem 0 2.5rem;margin-top:auto;text-align:center;color:#a6adbb; }
+    .footer-links { display:flex;justify-content:center;flex-wrap:wrap;gap:1rem;margin-top:.75rem; }
+    @media(max-width:760px){.topbar{grid-template-columns:auto 1fr}.nav-links{justify-content:flex-end}.hero-card{grid-template-columns:1fr;text-align:center}.app-icon{margin:auto}.platform-badges,.cta-row{justify-content:center}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand-link" href="../XZDDev/index.html" aria-label="XZDDev home"><img src="https://github.com/XZDDev.png" alt="XZDDev logo" class="brand-logo" /></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="primaryNavigation" aria-label="Primary" aria-hidden="true"><a href="../XZDDev/index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../mythicquest/mythicquest.html">MythicQuest</a><a href="../releasequest/releasequest.html">ReleaseQuest</a><a href="watermarkguard.html" aria-current="page">Watermark Guard</a><a href="../olilo/olilo-status.html">Olilo Status</a></nav>
+    </div>
+    <header class="hero"><div class="hero-card">
+      <img src="watermarkguard.png" alt="Watermark Guard app icon" class="app-icon" />
+      <div><span class="app-badge">Available now · Windows</span><h1>Watermark Guard</h1>
+        <p class="intro">Keep the Windows Insider build watermark hidden while Explorer is running. Watermark Guard finds and validates the matching watermark routine, applies the change to Explorer’s live process, and watches for Explorer restarts so it can reapply it.</p>
+        <div class="platform-badges" aria-label="Supported platforms"><span class="platform-badge">Windows 10 version 2004+</span><span class="platform-badge">x64</span><span class="platform-badge">ARM64</span></div>
+        <div class="cta-row"><a class="button" href="https://github.com/XZDDev/WatermarkGuard/releases/latest" target="_blank" rel="noopener noreferrer">Download for Windows</a><a href="https://github.com/XZDDev/WatermarkGuard" target="_blank" rel="noopener noreferrer">View source on GitHub</a></div>
+      </div>
+    </div></header>
+    <main>
+      <section><div class="section-card"><h2>About Watermark Guard</h2>
+        <p class="section-copy">Watermark Guard is a free, open source WinUI 3 utility for Windows Insider users. It checks Microsoft’s symbols for the current Windows build and validates a nearby Insider build’s symbol when the exact one is unavailable. It supports x64 and ARM64 devices.</p>
+        <ul class="features-list"><li>Applies the change to the desktop’s Explorer process, without installing a service or requesting elevation.</li><li>Monitors Explorer and reapplies the change after Explorer restarts.</li><li>Can optionally start hidden in the notification area when you sign in.</li><li>Caches required symbol files locally and reports when it cannot validate a safe match.</li></ul>
+        <p class="section-copy"><strong>Compatibility note:</strong> Watermark Guard changes Explorer’s live process memory and depends on undocumented Windows internals. A Windows update can change those internals and temporarily break compatibility. It does not edit system files, activate Windows, or remove the separate “Activate Windows” watermark.</p>
+      </div></section>
+      <section><div class="section-card"><h2>Watermark Guard on Windows</h2><img class="screenshot" src="watermarkguard-screenshot.png" alt="Watermark Guard window showing Explorer watermark status, Apply now and startup controls" /></div></section>
+    </main>
+    <footer><div>© 2026-2027 Aaron Doe (XZDDev)</div><div class="footer-links"><a href="../XZDDev/index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../mythicquest/mythicquest.html">MythicQuest</a><a href="../releasequest/releasequest.html">ReleaseQuest</a><a href="watermarkguard.html">Watermark Guard</a><a href="../olilo/olilo-status.html">Olilo Status</a><a href="../compliance/privacy.html">Privacy Policy</a><a href="../compliance/support.html">Support</a><a href="../compliance/legal.html">Legal</a></div></footer>
+  </div>
+  <script src="../assets/social-links.js"></script><script src="../assets/navigation.js"></script>
+</body>
+</html>
