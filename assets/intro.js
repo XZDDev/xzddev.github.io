@@ -16,9 +16,9 @@
   intro.setAttribute('aria-label', 'XZDDev launch introduction');
   intro.innerHTML = `
     <div class="launch-copy">
-      <div class="launch-brand"><span class="launch-brand-mark">X</span><span>XZDDEV</span></div>
+      <div class="launch-brand"><img class="launch-brand-mark" src="https://github.com/XZDDev.png" alt="XZDDev profile" /><span>XZDDEV</span></div>
       <h1 class="launch-title">LAUNCH SEQUENCE</h1>
-      <p class="launch-subtitle">INITIALISING&nbsp; / &nbsp;XZDDEV.DEV</p>
+      <p class="launch-subtitle">INITIALISING&nbsp; / &nbsp;XZDDEV.UK</p>
     </div>
     <pre class="launch-rain launch-rain--left" aria-hidden="true">01010110
 const launch = true;

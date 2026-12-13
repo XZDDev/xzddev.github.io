@@ -17,7 +17,7 @@
 .launch-intro::after { inset:-50% -20%; background:linear-gradient(110deg,transparent 46%,rgba(97,231,207,.08) 50%,transparent 54%); transform:translateX(-60%); animation:introScan 1.6s ease-in-out infinite; }
 .launch-copy { position:absolute; z-index:4; top:13%; width:100%; padding:0 1rem; text-align:center; }
 .launch-brand { display:inline-flex; align-items:center; gap:.65rem; color:var(--intro-accent); font-size:.72rem; font-weight:700; letter-spacing:.2em; }
-.launch-brand-mark { width:30px; height:30px; display:grid; place-items:center; border:1px solid rgba(97,231,207,.6); border-radius:50%; box-shadow:0 0 24px rgba(97,231,207,.2); font-size:.85rem; }
+.launch-brand-mark { width:30px; height:30px; display:block; border:1px solid rgba(97,231,207,.6); border-radius:50%; box-shadow:0 0 24px rgba(97,231,207,.2); object-fit:cover; }
 .launch-title { margin:1.1rem 0 .4rem; color:#effcf9; font-size:clamp(1.35rem,4vw,2.15rem); letter-spacing:.13em; }
 .launch-subtitle { margin:0; color:#7a9a9a; font-size:.7rem; letter-spacing:.14em; }
 .launch-status { position:absolute; z-index:4; bottom:9%; width:100%; padding:0 1.2rem; color:#79a7a2; text-align:center; font-size:.62rem; letter-spacing:.1em; }
